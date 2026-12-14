@@ -1,5 +1,11 @@
 # Changelog
 
+## v5.11.1
+
+### Changed
+
+- Dependency updates; first release published via trusted publishing with staged approval
+
 ## v5.11.0
 
 ### Added

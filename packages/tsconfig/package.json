@@ -1,6 +1,6 @@
 {
   "name": "@recidiviz/tsconfig",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Typescript config bases for Recidiviz web applications",
   "author": "Recidiviz <team@recidiviz.org>",
   "files": [
