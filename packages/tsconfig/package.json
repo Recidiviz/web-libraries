@@ -8,6 +8,11 @@
     "e2e.json"
   ],
   "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Recidiviz/web-libraries.git",
+    "directory": "packages/tsconfig"
+  },
   "engines": {
     "node": ">=16.x.x"
   },
