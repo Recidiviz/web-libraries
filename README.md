@@ -26,7 +26,7 @@ The release process is semi-automated and relies on Github Actions. When you are
 1. Open a pull request to update the `package.json`,
 1. Once that pull request is merged, create a Github Release on `main` for that package. Include a changelog in the body of the Release. The tag for this release **must** follow the naming convention `[package]@[version-number]`, where `package` matches the name of the package's directory (e.g., `eslint-config` for `packages/eslint-config`). The version number should also match the version bump you just merged.
 1. When that release is created, a Github Action ([publish-packages.yml](./.github/workflows/publish-packages.yml)) **stages** the package matching the tagged name on npm, using [trusted publishing](https://docs.npmjs.com/trusted-publishers) (no npm token is stored in this repository). A staged version is uploaded to npm but is **not** published or installable until it is approved. The job log ends with a line like `+ @recidiviz/[package]@[version-number] (staged with id [stage-id])`.
-1. A maintainer of the package on npm, with two-factor authentication enabled on their account, approves the staged version. From the CLI (npm 11.15.0 or later, logged in with `npm login`):
+1. A maintainer of the package on npm, with two-factor authentication enabled on their account, approves the staged version. From the CLI (using the same npm version as the workflow, `npm install -g npm@11.21.3`, and logged in with `npm login`):
 
    ```sh
    npm stage list @recidiviz/[package]   # find the stage id for the version
