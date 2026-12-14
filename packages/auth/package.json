@@ -4,6 +4,11 @@
   "description": "Auth0-Powered Authentication Module",
   "author": "Recidiviz <team@recidiviz.org>",
   "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Recidiviz/web-libraries.git",
+    "directory": "packages/auth"
+  },
   "engines": {
     "node": ">=12.x.x"
   },
